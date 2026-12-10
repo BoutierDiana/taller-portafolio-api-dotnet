@@ -8,7 +8,7 @@ Crea desde cero una API en C# que muestra quién eres, tus proyectos y tus conta
 
 Haz clic en el botón (necesitas haber iniciado sesión en GitHub):
 
-[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)]([https://codespaces.new/dianaboutier/taller-portafolio-api-dotnet](https://codespaces.new/BoutierDiana/taller-portafolio-api-dotnet))
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/BoutierDiana/taller-portafolio-api-dotnet)
 
 Espera 1–2 minutos mientras se prepara tu entorno. No necesitas instalar nada.
 
